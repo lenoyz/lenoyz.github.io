@@ -24,10 +24,10 @@ repository               : "lenoyz/lenoyz.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : ""
+  name             : "Chi Zhang"
   pronouns         : # example: "she/her"  
-  bio              : ""
-  location         : ""
+  bio              : "C'est la vie !"
+  location         : "Seoul, South Korea"
   employer         : ""
   uri              : # URL
   email            : "" 
