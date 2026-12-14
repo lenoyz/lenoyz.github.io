@@ -24,7 +24,7 @@ My research interests broadly lie in **Efficient AI and Multimodal AI**, with pr
 <div class="experience-list" markdown="0">
 
   <div class="experience-item">
-    <div class="experience-date">Mar 2027 –</div>
+    <div class="experience-date">Mar 2027 – Present</div>
     <div class="experience-description">
       Incoming Ph.D. Student, Kyung Hee University
       (Advisor: <a href="https://www.sunghachoi.com/">Prof. Sungha Choi</a>)
