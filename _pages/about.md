@@ -30,7 +30,7 @@ If you have anything to discuss or questions about my work, feel free to contact
 
 .experience-item {
   display: grid;
-  grid-template-columns: 220px minmax(0, 1fr);
+  grid-template-columns: 150px minmax(0, 1fr);
   column-gap: 20px;
   align-items: baseline;
   margin-bottom: 1.2em;
@@ -45,7 +45,7 @@ If you have anything to discuss or questions about my work, feel free to contact
   line-height: 1.6;
 }
 
-@media screen and (max-width: 968px) {
+@media screen and (max-width: 768px) {
   .experience-item {
     grid-template-columns: 1fr;
     row-gap: 4px;
