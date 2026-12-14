@@ -64,14 +64,14 @@ My research interests broadly lie in **Efficient AI and Multimodal AI**, with pr
   <div class="experience-item">
     <div class="experience-date">2024 – 2026</div>
     <div class="experience-description">
-      AI Researcher, ELROILAB Inc., Seoul, South Korea
+      AI Researcher, [ELROILAB Inc.](https://elroilab.com/)
     </div>
   </div>
 
   <div class="experience-item">
     <div class="experience-date">2021 – 2024</div>
     <div class="experience-description">
-      M.S. Student in Computer Engineering, Dongguk University, Seoul, South Korea
+      M.S. in Computer Engineering, Dongguk University
     </div>
   </div>
 
