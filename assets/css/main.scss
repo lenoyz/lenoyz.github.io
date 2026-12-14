@@ -65,3 +65,36 @@ body {
 .custom-footer {
   margin-top: auto;
 }
+
+
+/* Experience section */
+
+.experience-list {
+  margin: 1.2em 0;
+}
+
+.experience-item {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  column-gap: 24px;
+  align-items: baseline;
+  margin-bottom: 1.2em;
+}
+
+.experience-date {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.experience-description {
+  line-height: 1.6;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+  .experience-item {
+    grid-template-columns: 1fr;
+    row-gap: 4px;
+  }
+}
