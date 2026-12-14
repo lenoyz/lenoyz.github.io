@@ -36,3 +36,32 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+/* Custom minimal footer */
+
+.custom-footer {
+  background-color: #1c1c1c;
+  color: #e5e5e5;
+  width: 100%;
+  padding: 14px 20px;
+  text-align: center;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  margin-top: 40px;
+}
+
+.custom-footer footer {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 0 !important;
+}
+
+.custom-footer {
+  margin-top: auto;
+}
