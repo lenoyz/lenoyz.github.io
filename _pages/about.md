@@ -21,10 +21,40 @@ My research interests broadly lie in **Efficient AI and Multimodal AI**, with pr
 
 ## Experience
 
+<style>
+.experience-list {
+  margin: 1em 0;
+}
+
+.experience-item {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  column-gap: 20px;
+  align-items: baseline;
+  margin-bottom: 1.2em;
+}
+
+.experience-date {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.experience-description {
+  line-height: 1.6;
+}
+
+@media screen and (max-width: 768px) {
+  .experience-item {
+    grid-template-columns: 1fr;
+    row-gap: 4px;
+  }
+}
+</style>
+
 <div class="experience-list" markdown="0">
 
   <div class="experience-item">
-    <div class="experience-date">Mar 2027 – Present</div>
+    <div class="experience-date">Mar 2027 –</div>
     <div class="experience-description">
       Incoming Ph.D. Student, Kyung Hee University
       (Advisor: <a href="https://www.sunghachoi.com/">Prof. Sungha Choi</a>)
