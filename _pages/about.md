@@ -21,13 +21,28 @@ My research interests broadly lie in **Efficient AI and Multimodal AI**, with pr
 
 ## Experience
 
-### Education
+<div class="experience-list" markdown="0">
 
-**Kyung Hee University**, South Korea
+  <div class="experience-item">
+    <div class="experience-date">Mar 2027 –</div>
+    <div class="experience-description">
+      Incoming Ph.D. Student, Kyung Hee University
+      (Advisor: <a href="https://www.sunghachoi.com/">Prof. Sungha Choi</a>)
+    </div>
+  </div>
 
-Ph.D. Student
+  <div class="experience-item">
+    <div class="experience-date">2024 – 2026</div>
+    <div class="experience-description">
+      AI Researcher, ELROILAB Inc., Seoul, South Korea
+    </div>
+  </div>
 
+  <div class="experience-item">
+    <div class="experience-date">2021 – 2024</div>
+    <div class="experience-description">
+      M.S. Student in Computer Engineering, Dongguk University, Seoul, South Korea
+    </div>
+  </div>
 
-### Research Experience
-
-<!-- Add research experience here -->
+</div>
