@@ -64,7 +64,7 @@ My research interests broadly lie in **Efficient AI and Multimodal AI**, with pr
   <div class="experience-item">
     <div class="experience-date">2024 – 2026</div>
     <div class="experience-description">
-      AI Researcher, [ELROILAB Inc.](https://elroilab.com/)
+      AI Researcher, <a href="https://elroilab.com/">ELROILAB Inc.</a>
     </div>
   </div>
 
