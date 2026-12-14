@@ -50,7 +50,12 @@ author_profile: true
     <hr class="pub-year-divider">
   {% endif %}
   <article class="pub-item">
-    <div class="pub-venue-badge">{{ post.venue_short | default: post.venue | escape }} ’{{ post.date | date: '%y' }}</div>
+    <div class="pub-venue-badge">
+      {{ post.venue_short | default: post.venue | escape }}
+      {% unless post.hide_badge_year %}
+        ’{{ post.date | date: '%y' }}
+      {% endunless %}
+    </div>
     <div>
       <div class="pub-title">{{ post.title | escape }}</div>
       <div class="pub-authors">{{ post.authors | markdownify | remove: '<p>' | remove: '</p>' }}</div>
