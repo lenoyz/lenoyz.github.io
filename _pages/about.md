@@ -9,14 +9,16 @@ redirect_from:
 
 I am an incoming Ph.D. student in the Department of Artificial Intelligence at Kyung Hee University, where I will be advised by [Prof. Sungha Choi](https://www.sunghachoi.com/) at the [Efficient Multimodal Intelligence Laboratory (EMIL)](https://emil.khu.ac.kr/).
 
-My research interests broadly lie in **Efficient AI and Multimodal AI**, with prior research experience in visual, graph-based, and hyperspectral anomaly detection.
+My research interests broadly lie in Efficient AI and Multimodal AI, with prior research experience in visual, graph-based, and hyperspectral anomaly detection.
+
+If you have anything to discuss or questions about my work, feel free to contact me.
 
 <!-- Personal introduction -->
 
 
 ## News
 
-- **Feb. 2026** — Expect to join the EMIL.
+- **Feb. 2027** — Expect to join the EMIL.
 
 
 ## Experience
@@ -43,7 +45,7 @@ My research interests broadly lie in **Efficient AI and Multimodal AI**, with pr
   line-height: 1.6;
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 968px) {
   .experience-item {
     grid-template-columns: 1fr;
     row-gap: 4px;
