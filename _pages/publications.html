@@ -57,12 +57,16 @@ classes: wide
 }
 </style>
 
+<p class="publication-description">
+  Publications in reverse chronological order.
+</p>
+
 <div class="publication-list">
 {% assign papers = site.publications | sort: 'sort_key' | reverse %}
 {% assign previous_year = '' %}
 {% for post in papers %}
   {% assign year = post.date | date: '%Y' %}
-  {% if previous_year != '' and previous_year != year %}
+  {% if previous_year != year %}
     <hr class="pub-year-divider">
   {% endif %}
   <article class="pub-item">
