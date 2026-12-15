@@ -7,18 +7,18 @@ redirect_from:
   - /about.html
 ---
 
-I am an incoming Ph.D. student in the Department of Artificial Intelligence at Kyung Hee University, where I will be advised by [Prof. Sungha Choi](https://www.sunghachoi.com/) at the [Efficient Multimodal Intelligence Laboratory (EMIL)](https://emil.khu.ac.kr/).
+I am an incoming Ph.D. student in the Department of Artificial Intelligence at Kyung Hee University, where I will be advised by [Prof. Sungha Choi](https://www.sunghachoi.com/) at the [Efficient Multimodal Intelligence Laboratory (EMIL)](https://emil.khu.ac.kr/). Previously, I worked as an AI researcher at ELROILAB Inc., where my research focused on improving the detection performance, robustness, and computational efficiency of deep learning models for hyperspectral food inspection.
 
-My research interests broadly lie in Efficient AI and Multimodal AI, with prior research experience in visual, graph-based, and hyperspectral anomaly detection.
+My current research interests broadly lie in Efficient AI and Multimodal AI, with prior research experience in visual, graph-based, and hyperspectral anomaly detection.
 
-If you have anything to discuss or questions about my work, feel free to contact me.
+Feel free to reach out if you would like to discuss research or have any questions about my work.
 
 <!-- Personal introduction -->
 
 
 ## News
 
-- **Feb. 2027** — Expect to join the EMIL.
+- **Jan. 2027** — Expect to join the EMIL.
 
 
 ## Experience
@@ -74,6 +74,7 @@ If you have anything to discuss or questions about my work, feel free to contact
     <div class="experience-date">2021 – 2024</div>
     <div class="experience-description">
       M.S. in Computer Engineering, Dongguk University
+      (Advisor: <a href="https://hri.dongguk.edu/professor/">Prof. Jin-Woo Jung</a>)
     </div>
   </div>
 
