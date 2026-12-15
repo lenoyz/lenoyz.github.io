@@ -1,3 +1,4 @@
+
 /* ==========================================================================
    MASTHEAD
    ========================================================================== */
@@ -25,14 +26,17 @@
   }
 
   &__inner-wrap {
-    @include container;
-    @include clearfix;
-    padding: 0.5em 1em;
-    font-family: $sans-serif-narrow;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 
-    @include breakpoint($x-large) {
-      max-width: $x-large;
-    }
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.5em 1.5rem;
+
+    font-family: $sans-serif-narrow;
 
     nav {
       z-index: 10;
@@ -44,7 +48,27 @@
   }
 }
 
+/* Site name */
+
+.site-brand {
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: var(--global-text-color);
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+
+  &:hover {
+    color: var(--global-text-color);
+    text-decoration: none;
+  }
+}
+
+/* Navigation menu */
+
 .masthead__menu {
+  margin-left: auto;
+  min-width: 0;
 
   ul {
     margin: 0;
@@ -66,16 +90,13 @@
   }
 }
 
-.masthead__menu-item.selected a {
-  color: var(--global-text-color);
-  font-weight: 700;
-  border-bottom: 2px solid var(--global-text-color);
-  pointer-events: none; /* Move this here */
-  cursor: default; /* Move this here too */
-}
+/* Active navigation item */
 
+.masthead__menu-item.selected a,
 .masthead__menu-item.selected a:hover {
-  color: var(--global-text-color);
-  border-bottom: 2px solid var(--global-text-color);
-  /* No need to repeat pointer-events and cursor here */
+  color: var(--global-link-color);
+  font-weight: 500;
+  border-bottom: none;
+  pointer-events: none;
+  cursor: default;
 }
