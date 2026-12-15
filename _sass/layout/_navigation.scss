@@ -1,8 +1,6 @@
-
 /* ==========================================================================
    NAVIGATION
    ========================================================================== */
-
 
 /*
    Breadcrumb navigation links
@@ -60,7 +58,7 @@
 
 .pagination {
   @include full();
-  @include clearfix;
+  @include clearfix();
   margin-top: 1em;
   padding-top: 1em;
 
@@ -122,8 +120,7 @@
     }
   }
 
-  /* Next/previous buttons */
-
+  /* next/previous buttons */
   &--pager {
     display: block;
     padding: 1em 2em;
@@ -177,76 +174,47 @@
 
 .greedy-nav {
   position: relative;
-  min-width: 0;
+  min-width: 250px;
   background: var(--global-bg-color);
-
-  /* Navigation links */
 
   a,
   #theme-toggle > button {
     display: block;
-    margin: 0 0.75rem;
+    margin: 0 1rem;
     padding: 0.5rem 0;
-
     color: var(--global-masthead-link-color);
-    font-size: 1rem;
-    font-weight: 400;
     text-decoration: none;
-
-    transition: color 0.2s ease;
 
     &:hover {
-      color: #526d82;
-      text-decoration: none;
+      color: var(--global-masthead-link-color-hover);
     }
   }
-
-  /* Active navigation item */
-
-  .masthead__menu-item.selected a,
-  .masthead__menu-item.selected a:hover {
-    color: #526d82;
-    font-weight: 500;
-    border-bottom: none;
-    text-decoration: none;
-  }
-
-  /* Mobile navigation toggle */
 
   > .greedy-nav__toggle {
     position: absolute;
     top: 0;
-    right: 0;
     height: 2.5rem;
+    right: 0;
     padding: 0 0.5rem;
-
     border: 0;
     outline: none;
     background-color: var(--global-bg-color);
     color: var(--global-text-color);
-
     cursor: pointer;
     z-index: 100;
-
-    &:focus-visible {
-      outline: 2px solid currentColor;
-      outline-offset: 2px;
-    }
   }
-
-  /* Visible navigation links */
 
   .visible-links {
     display: table;
-    margin-left: auto;
 
     li {
       display: table-cell;
       vertical-align: middle;
-      white-space: nowrap;
-      font-weight: 400;
 
       &:first-child {
+        font-weight: bold;
+        text-wrap: wrap;
+
         a {
           margin-left: 0;
         }
@@ -259,16 +227,12 @@
       }
     }
 
-    /* Color theme toggle */
-
     #theme-toggle {
       > button {
         margin-right: 0;
         width: 25px;
-
         display: flex;
         justify-content: center;
-
         cursor: pointer;
         background: transparent;
         border: 0;
@@ -281,18 +245,40 @@
         }
       }
     }
-  }
 
-  /* Hidden navigation links */
+    a,
+    #theme-toggle > button {
+      position: relative;
+
+      &:before {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        height: 4px;
+        background: var(--global-border-color);
+        width: 100%;
+        -webkit-transition: $global-transition;
+        transition: $global-transition;
+        -webkit-transform: scaleX(0);
+            -ms-transform: scaleX(0);
+                transform: scaleX(0); /* hide*/
+      }
+
+      &:hover:before {
+        -webkit-transform: scaleX(1);
+            -ms-transform: scaleX(1);
+                transform: scaleX(1); /* reveal*/
+      }
+    }
+  }
 
   .hidden-links {
     position: absolute;
     top: 100%;
     right: 0;
-
     margin-top: 15px;
     padding: 5px;
-
     border: 1px solid var(--global-border-color);
     border-radius: $border-radius;
     background: var(--global-bg-color);
@@ -315,11 +301,9 @@
       top: -11px;
       right: 10px;
       width: 0;
-
       border-style: solid;
       border-width: 0 10px 10px;
       border-color: var(--global-border-color) transparent;
-
       display: block;
       z-index: 0;
     }
@@ -330,11 +314,9 @@
       top: -10px;
       right: 10px;
       width: 0;
-
       border-style: solid;
       border-width: 0 10px 10px;
       border-color: var(--global-bg-color) transparent;
-
       display: block;
       z-index: 1;
     }
@@ -464,8 +446,7 @@
     font-weight: normal;
   }
 
-  /* Hide sub-sub links on small screens */
-
+  /* hide sub sub links on small screens*/
   li > ul li {
     display: none;
 
