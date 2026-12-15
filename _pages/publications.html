@@ -152,6 +152,11 @@ classes: wide
       <div class="pub-authors">{{ post.authors | markdownify | remove: '<p>' | remove: '</p>' }}</div>
       <div class="pub-venue"><em>{{ post.venue | escape }}</em>, {{ year }}</div>
     </div>
+    <div class="pub-year-label">
+      {% if previous_year != year %}
+        {{ year }}
+      {% endif %}
+    </div>
   </article>
   {% assign previous_year = year %}
 {% endfor %}
