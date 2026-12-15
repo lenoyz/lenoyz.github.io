@@ -55,6 +55,77 @@ classes: wide
   margin: 0 auto !important;
   padding: 0 1.5rem !important;
 }
+/* Page title */
+
+.archive .page__title {
+  font-size: 2.6rem;
+  font-weight: 300;
+  line-height: 1.2;
+  margin-bottom: 0.4em;
+}
+
+/* Publication description */
+
+.publication-description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+/* Three-column publication layout */
+
+.publication-list .pub-item {
+  grid-template-columns: 8rem minmax(0, 1fr) 4rem;
+  column-gap: 1.25rem;
+  align-items: start;
+}
+
+/* Year label */
+
+.publication-list .pub-year-label {
+  font-size: 2rem;
+  font-weight: 300;
+  line-height: 1;
+  text-align: right;
+  color: var(--global-text-color);
+  opacity: 0.2;
+}
+
+/* Year divider */
+
+.publication-list .pub-year-divider {
+  border: 0;
+  border-top: 1px solid var(--global-border-color);
+  opacity: 1;
+  margin: 2rem 0 1.5rem;
+}
+
+/* Paper typography */
+
+.publication-list .pub-title {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.publication-list .pub-authors,
+.publication-list .pub-venue {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+  .publication-list .pub-item {
+    grid-template-columns: 1fr;
+    gap: 0.45rem;
+  }
+
+  .publication-list .pub-year-label {
+    display: none;
+  }
+}
 </style>
 
 <p class="publication-description">
