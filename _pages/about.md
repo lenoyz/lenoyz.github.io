@@ -33,16 +33,17 @@ Feel free to reach out if you would like to discuss research or have any questio
   grid-template-columns: 150px minmax(0, 1fr);
   column-gap: 20px;
   align-items: baseline;
-  margin-bottom: 1.2em;
+  margin-bottom: 0.8em;
+  font-size: 0.9em;
 }
 
 .experience-date {
-  font-weight: 700;
+  font-weight: 600;
   white-space: nowrap;
 }
 
 .experience-description {
-  line-height: 1.6;
+  line-height: 1.5;
 }
 
 @media screen and (max-width: 768px) {
