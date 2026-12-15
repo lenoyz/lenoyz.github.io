@@ -174,13 +174,13 @@
 
 .greedy-nav {
   position: relative;
-  min-width: 250px;
+  min-width: 0;
   background: var(--global-bg-color);
 
   a,
   #theme-toggle > button {
     display: block;
-    margin: 0 1rem;
+    margin: 0 0.75rem;
     padding: 0.5rem 0;
     color: var(--global-masthead-link-color);
     text-decoration: none;
@@ -206,14 +206,15 @@
 
   .visible-links {
     display: table;
+    margin-left: auto;
 
     li {
       display: table-cell;
       vertical-align: middle;
 
       &:first-child {
-        font-weight: bold;
-        text-wrap: wrap;
+        font-weight: 400;
+        text-wrap: nowrap;
 
         a {
           margin-left: 0;
